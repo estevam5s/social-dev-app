@@ -1,0 +1,91 @@
+{
+  "expo": {
+    "name": "SocialDev",
+    "slug": "socialdev-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+  "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+  "image": "./assets/images/splash-icon.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#1a202c",
+      "androidStatusBar": {
+        "hidden": true
+      },
+      "androidNavigationBar": {
+        "hidden": true
+      }
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.socialdev.app",
+      "splash": {
+  "image": "./assets/images/splash-icon.png",
+        "resizeMode": "cover",
+        "backgroundColor": "#1a202c"
+      },
+      "infoPlist": {
+        "NSCameraUsageDescription": "Este app usa a câmera para permitir que você tire fotos para o seu perfil e postagens.",
+        "NSPhotoLibraryUsageDescription": "Este app usa a biblioteca de fotos para permitir que você selecione imagens para o seu perfil e postagens."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#1a202c"
+      },
+      "splash": {
+  "image": "./assets/images/splash-icon.png",
+        "resizeMode": "cover",
+        "backgroundColor": "#1a202c",
+        "androidStatusBar": {
+          "hidden": true
+        },
+        "androidNavigationBar": {
+          "hidden": true
+        }
+      },
+      "package": "com.socialdev.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Este app usa a biblioteca de fotos para permitir que você selecione imagens.",
+          "cameraPermission": "Este app usa a câmera para permitir que você tire fotos."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#2563eb"
+        }
+      ]
+    ],
+    "owner": "estevam7s",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "c931e2d4-f75f-49c1-8732-4c4665d7a962"
+      }
+    }
+  }
+}
